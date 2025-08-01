@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom animations */
+  --animate-spin: spin 1s linear infinite;
+  
+  /* Custom colors (optional - you can add your own brand colors) */
+  --color-brand-50: #eff6ff;
+  --color-brand-100: #dbeafe;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  
+  /* Custom breakpoints (if needed) */
+  --breakpoint-3xl: 1920px;
+  
+  /* Custom spacing (if needed) */
+  --space-18: 4.5rem;
+  
+  /* Custom easing curves */
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom utilities (if needed) */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

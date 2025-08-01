@@ -1,0 +1,69 @@
+{
+  "leaderboard": [
+    {
+      "id": 1,
+      "name": "Priya Patel",
+      "donations": 1558250,
+      "rank": 1,
+      "change": 0,
+      "avatar": "PP"
+    },
+    {
+      "id": 2,
+      "name": "Rohan Gupta",
+      "donations": 1346600,
+      "rank": 2,
+      "change": 1,
+      "avatar": "RG"
+    },
+    {
+      "id": 3,
+      "name": "Dinesh Karthic",
+      "donations": 1068250,
+      "rank": 3,
+      "change": -1,
+      "avatar": "DK"
+    },
+    {
+      "id": 4,
+      "name": "Ananya Singh",
+      "donations": 947800,
+      "rank": 4,
+      "change": 2,
+      "avatar": "AS"
+    },
+    {
+      "id": 5,
+      "name": "Vikram Nair",
+      "donations": 909750,
+      "rank": 5,
+      "change": -1,
+      "avatar": "VN"
+    },
+    {
+      "id": 6,
+      "name": "Sneha Reddy",
+      "donations": 814800,
+      "rank": 6,
+      "change": 0,
+      "avatar": "SR"
+    },
+    {
+      "id": 7,
+      "name": "Karthik Iyer",
+      "donations": 714800,
+      "rank": 7,
+      "change": 1,
+      "avatar": "KI"
+    },
+    {
+      "id": 8,
+      "name": "Rhea Kapoor",
+      "donations": 602750,
+      "rank": 8,
+      "change": -2,
+      "avatar": "RK"
+    }
+  ],
+  "lastUpdated": "2025-08-01T19:00:00Z"
+}

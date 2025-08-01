@@ -1,0 +1,26 @@
+{
+  "id": 1,
+  "name": "Dinesh Karthic",
+  "email": "dinesh.karthic@company.gg",
+  "referralCode": "dineshkarthic1135",
+  "totalDonations": 1068250,
+  "donationsThisMonth": 266000,
+  "rank": 3,
+  "joinDate": "2025-01-15",
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Rising Star",
+      "description": "Reached ₹4,15,000 in donations",
+      "unlocked": true,
+      "unlockedDate": "2025-01-20"
+    },
+    {
+      "id": 2,
+      "title": "Team Player",
+      "description": "Referred 10+ people",
+      "unlocked": true,
+      "unlockedDate": "2025-01-25"
+    }
+  ]
+}
